@@ -1,1 +1,2 @@
-print("Hello world, from server!")
+local padsManager = require(script.Services.padsManager)
+padsManager:Spawn(36, "Square")
